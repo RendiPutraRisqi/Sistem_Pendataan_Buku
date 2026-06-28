@@ -1,16 +1,19 @@
 # Sistem Pendataan Buku
 
-Project Sistem Pendataan Buku berbasis PHP dan MySQL.
+Project Sistem Pendataan Buku berbasis PHP Native dan MySQL.
 
 ## Fitur
-- Tambah data buku
-- Edit data buku
-- Hapus data buku
-- Tampil data buku
+- Menampilkan data buku
+- Menambah data buku
+- Mengubah data buku
+- Menghapus data buku
 
 ## Teknologi
-- PHP
+- PHP Native
 - MySQL
 - HTML
 - CSS
 - JavaScript
+
+## Author
+Rendi Putra Risqi
